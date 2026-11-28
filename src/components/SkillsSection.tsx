@@ -15,7 +15,7 @@ const categories = [
     title: "Backend",
     skills: [
       { name: "Node.js", level: 85 },
-      { name: "Express.js", level: 88 },
+      { name: "Express.js", level: 85 },
       { name: "Postman", level: 85 },
     ],
   },
