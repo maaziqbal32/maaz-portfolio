@@ -6,7 +6,7 @@ const categories = [
     title: "Frontend",
     skills: [
       { name: "React.js", level: 92 },
-      { name: "Next.js", level: 78 },
+      { name: "Next.js", level: 80 },
       { name: "Tailwind CSS", level: 90 },
       { name: "JavaScript", level: 88 },
     ],
