@@ -24,7 +24,7 @@ const categories = [
     skills: [
       { name: "MongoDB", level: 85 },
       { name: "Firebase", level: 70 },
-      { name: "MySQL", level: 80 },
+      { name: "MySQL", level: 85 },
     ],
   },
   {
