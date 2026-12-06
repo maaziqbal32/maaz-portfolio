@@ -31,7 +31,7 @@ const categories = [
     title: "Tools",
     skills: [
       { name: "Git", level: 90 },
-      { name: "GitHub", level: 88 },
+      { name: "GitHub", level: 80 },
       { name: "Vercel", level: 85 },
     ],
   },
