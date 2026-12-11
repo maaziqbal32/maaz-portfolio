@@ -32,7 +32,7 @@ const categories = [
     skills: [
       { name: "Git", level: 90 },
       { name: "GitHub", level: 85 },
-      { name: "Vercel", level: 85 },
+      { name: "Vercel", level: 83 },
     ],
   },
 ];
